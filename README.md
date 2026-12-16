@@ -197,4 +197,4 @@ python code/run_all.py --quick --skip-gifs
 
 ## Author
 
-**[redacted]**
+**Frysland-2024**
